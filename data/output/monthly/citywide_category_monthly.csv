@@ -94,7 +94,7 @@ Aggravated Assault,2026-08-01,586,594
 Aggravated Assault,2026-09-01,583,596
 Aggravated Assault,2026-10-01,545,571
 Aggravated Assault,2026-11-01,475,534
-Aggravated Assault,2026-12-01,11,344
+Aggravated Assault,2026-12-01,29,350
 Aggravated Battery,2019-01-01,468,NA
 Aggravated Battery,2019-02-01,476,NA
 Aggravated Battery,2019-03-01,576,507
@@ -188,9 +188,9 @@ Aggravated Battery,2026-06-01,661,638
 Aggravated Battery,2026-07-01,727,685
 Aggravated Battery,2026-08-01,694,694
 Aggravated Battery,2026-09-01,635,685
-Aggravated Battery,2026-10-01,648,659
+Aggravated Battery,2026-10-01,649,659
 Aggravated Battery,2026-11-01,565,616
-Aggravated Battery,2026-12-01,21,411
+Aggravated Battery,2026-12-01,35,416
 Arson,2019-01-01,22,NA
 Arson,2019-02-01,29,NA
 Arson,2019-03-01,28,26
@@ -374,14 +374,14 @@ Burglary,2026-01-01,750,812
 Burglary,2026-02-01,783,801
 Burglary,2026-03-01,1224,919
 Burglary,2026-04-01,1248,1085
-Burglary,2026-05-01,1534,1335
+Burglary,2026-05-01,1535,1336
 Burglary,2026-06-01,1285,1356
 Burglary,2026-07-01,1207,1342
-Burglary,2026-08-01,1293,1262
-Burglary,2026-09-01,1227,1242
+Burglary,2026-08-01,1294,1262
+Burglary,2026-09-01,1227,1243
 Burglary,2026-10-01,1245,1255
-Burglary,2026-11-01,1200,1224
-Burglary,2026-12-01,30,825
+Burglary,2026-11-01,1205,1226
+Burglary,2026-12-01,63,838
 Criminal Sexual Abuse,2019-01-01,120,NA
 Criminal Sexual Abuse,2019-02-01,120,NA
 Criminal Sexual Abuse,2019-03-01,124,121
@@ -469,14 +469,14 @@ Criminal Sexual Abuse,2025-12-01,108,124
 Criminal Sexual Abuse,2026-01-01,122,119
 Criminal Sexual Abuse,2026-02-01,98,109
 Criminal Sexual Abuse,2026-03-01,139,120
-Criminal Sexual Abuse,2026-04-01,150,129
+Criminal Sexual Abuse,2026-04-01,151,129
 Criminal Sexual Abuse,2026-05-01,143,144
-Criminal Sexual Abuse,2026-06-01,128,140
+Criminal Sexual Abuse,2026-06-01,128,141
 Criminal Sexual Abuse,2026-07-01,138,136
 Criminal Sexual Abuse,2026-08-01,150,139
 Criminal Sexual Abuse,2026-09-01,140,143
 Criminal Sexual Abuse,2026-10-01,136,142
-Criminal Sexual Abuse,2026-11-01,119,132
+Criminal Sexual Abuse,2026-11-01,121,132
 Criminal Sexual Abuse,2026-12-01,5,87
 Criminal Sexual Assault,2019-01-01,188,NA
 Criminal Sexual Assault,2019-02-01,130,NA
@@ -514,7 +514,7 @@ Criminal Sexual Assault,2021-09-01,147,153
 Criminal Sexual Assault,2021-10-01,147,150
 Criminal Sexual Assault,2021-11-01,139,144
 Criminal Sexual Assault,2021-12-01,139,142
-Criminal Sexual Assault,2022-01-01,162,147
+Criminal Sexual Assault,2022-01-01,163,147
 Criminal Sexual Assault,2022-02-01,157,153
 Criminal Sexual Assault,2022-03-01,152,157
 Criminal Sexual Assault,2022-04-01,164,158
@@ -562,18 +562,18 @@ Criminal Sexual Assault,2025-09-01,150,170
 Criminal Sexual Assault,2025-10-01,171,172
 Criminal Sexual Assault,2025-11-01,145,155
 Criminal Sexual Assault,2025-12-01,156,157
-Criminal Sexual Assault,2026-01-01,164,155
+Criminal Sexual Assault,2026-01-01,165,155
 Criminal Sexual Assault,2026-02-01,133,151
-Criminal Sexual Assault,2026-03-01,181,159
+Criminal Sexual Assault,2026-03-01,181,160
 Criminal Sexual Assault,2026-04-01,150,155
-Criminal Sexual Assault,2026-05-01,185,172
-Criminal Sexual Assault,2026-06-01,173,169
+Criminal Sexual Assault,2026-05-01,186,172
+Criminal Sexual Assault,2026-06-01,174,170
 Criminal Sexual Assault,2026-07-01,169,176
-Criminal Sexual Assault,2026-08-01,163,168
+Criminal Sexual Assault,2026-08-01,163,169
 Criminal Sexual Assault,2026-09-01,192,175
 Criminal Sexual Assault,2026-10-01,190,182
-Criminal Sexual Assault,2026-11-01,144,175
-Criminal Sexual Assault,2026-12-01,4,113
+Criminal Sexual Assault,2026-11-01,150,177
+Criminal Sexual Assault,2026-12-01,4,115
 Disorderly Conduct,2019-01-01,153,NA
 Disorderly Conduct,2019-02-01,187,NA
 Disorderly Conduct,2019-03-01,212,184
@@ -669,7 +669,7 @@ Disorderly Conduct,2026-08-01,166,185
 Disorderly Conduct,2026-09-01,211,184
 Disorderly Conduct,2026-10-01,158,178
 Disorderly Conduct,2026-11-01,150,173
-Disorderly Conduct,2026-12-01,6,105
+Disorderly Conduct,2026-12-01,9,106
 Drug Abuse,2019-01-01,1158,NA
 Drug Abuse,2019-02-01,1142,NA
 Drug Abuse,2019-03-01,1234,1178
@@ -765,7 +765,7 @@ Drug Abuse,2026-08-01,501,501
 Drug Abuse,2026-09-01,509,517
 Drug Abuse,2026-10-01,544,518
 Drug Abuse,2026-11-01,466,506
-Drug Abuse,2026-12-01,18,343
+Drug Abuse,2026-12-01,36,349
 Embezzlement,2019-01-01,6,NA
 Embezzlement,2019-02-01,3,NA
 Embezzlement,2019-03-01,5,5
@@ -941,7 +941,7 @@ Forgery & Counterfeiting,2026-06-01,76,69
 Forgery & Counterfeiting,2026-07-01,69,69
 Forgery & Counterfeiting,2026-08-01,49,65
 Forgery & Counterfeiting,2026-09-01,48,55
-Forgery & Counterfeiting,2026-10-01,40,46
+Forgery & Counterfeiting,2026-10-01,41,46
 Forgery & Counterfeiting,2026-11-01,22,37
 Forgery & Counterfeiting,2026-12-01,3,22
 Fraud,2019-01-01,1519,NA
@@ -1019,27 +1019,27 @@ Fraud,2024-12-01,1171,1221
 Fraud,2025-01-01,1257,1205
 Fraud,2025-02-01,1268,1232
 Fraud,2025-03-01,1397,1307
-Fraud,2025-04-01,1244,1303
-Fraud,2025-05-01,1269,1303
-Fraud,2025-06-01,1205,1239
+Fraud,2025-04-01,1245,1303
+Fraud,2025-05-01,1269,1304
+Fraud,2025-06-01,1206,1240
 Fraud,2025-07-01,1372,1282
-Fraud,2025-08-01,1272,1283
+Fraud,2025-08-01,1273,1284
 Fraud,2025-09-01,1216,1287
-Fraud,2025-10-01,1256,1248
+Fraud,2025-10-01,1257,1249
 Fraud,2025-11-01,1094,1189
-Fraud,2025-12-01,1107,1152
-Fraud,2026-01-01,1200,1134
-Fraud,2026-02-01,1042,1116
-Fraud,2026-03-01,1141,1128
-Fraud,2026-04-01,1133,1105
-Fraud,2026-05-01,1113,1129
+Fraud,2025-12-01,1107,1153
+Fraud,2026-01-01,1202,1134
+Fraud,2026-02-01,1042,1117
+Fraud,2026-03-01,1142,1129
+Fraud,2026-04-01,1134,1106
+Fraud,2026-05-01,1113,1130
 Fraud,2026-06-01,1096,1114
 Fraud,2026-07-01,1199,1136
-Fraud,2026-08-01,1071,1122
-Fraud,2026-09-01,1005,1092
-Fraud,2026-10-01,1141,1072
-Fraud,2026-11-01,869,1005
-Fraud,2026-12-01,33,681
+Fraud,2026-08-01,1074,1123
+Fraud,2026-09-01,1005,1093
+Fraud,2026-10-01,1141,1073
+Fraud,2026-11-01,871,1006
+Fraud,2026-12-01,71,694
 Gambling,2019-01-01,4,NA
 Gambling,2019-02-01,2,NA
 Gambling,2019-03-01,5,4
@@ -1302,7 +1302,7 @@ Liquor License,2026-08-01,20,21
 Liquor License,2026-09-01,37,28
 Liquor License,2026-10-01,20,26
 Liquor License,2026-11-01,11,23
-Liquor License,2026-12-01,2,11
+Liquor License,2026-12-01,3,11
 Misc Non-Index Offense,2019-01-01,2290,NA
 Misc Non-Index Offense,2019-02-01,2151,NA
 Misc Non-Index Offense,2019-03-01,2256,2232
@@ -1395,10 +1395,10 @@ Misc Non-Index Offense,2026-05-01,2019,1989
 Misc Non-Index Offense,2026-06-01,1928,1953
 Misc Non-Index Offense,2026-07-01,2146,2031
 Misc Non-Index Offense,2026-08-01,2057,2044
-Misc Non-Index Offense,2026-09-01,1924,2042
-Misc Non-Index Offense,2026-10-01,2041,2007
-Misc Non-Index Offense,2026-11-01,1838,1934
-Misc Non-Index Offense,2026-12-01,77,1319
+Misc Non-Index Offense,2026-09-01,1923,2042
+Misc Non-Index Offense,2026-10-01,2042,2007
+Misc Non-Index Offense,2026-11-01,1842,1936
+Misc Non-Index Offense,2026-12-01,155,1346
 Motor Vehicle Theft,2019-01-01,707,NA
 Motor Vehicle Theft,2019-02-01,654,NA
 Motor Vehicle Theft,2019-03-01,717,693
@@ -1490,11 +1490,11 @@ Motor Vehicle Theft,2026-04-01,1426,1428
 Motor Vehicle Theft,2026-05-01,1665,1539
 Motor Vehicle Theft,2026-06-01,1624,1572
 Motor Vehicle Theft,2026-07-01,1724,1671
-Motor Vehicle Theft,2026-08-01,1606,1651
-Motor Vehicle Theft,2026-09-01,1483,1604
+Motor Vehicle Theft,2026-08-01,1607,1652
+Motor Vehicle Theft,2026-09-01,1483,1605
 Motor Vehicle Theft,2026-10-01,1470,1520
-Motor Vehicle Theft,2026-11-01,1378,1444
-Motor Vehicle Theft,2026-12-01,36,961
+Motor Vehicle Theft,2026-11-01,1381,1445
+Motor Vehicle Theft,2026-12-01,87,979
 Murder,2019-01-01,23,NA
 Murder,2019-02-01,25,NA
 Murder,2019-03-01,34,27
@@ -1670,9 +1670,9 @@ Offenses Against Family,2022-09-01,81,85
 Offenses Against Family,2022-10-01,79,87
 Offenses Against Family,2022-11-01,59,73
 Offenses Against Family,2022-12-01,62,67
-Offenses Against Family,2023-01-01,121,81
-Offenses Against Family,2023-02-01,93,92
-Offenses Against Family,2023-03-01,77,97
+Offenses Against Family,2023-01-01,123,81
+Offenses Against Family,2023-02-01,93,93
+Offenses Against Family,2023-03-01,77,98
 Offenses Against Family,2023-04-01,79,83
 Offenses Against Family,2023-05-01,76,77
 Offenses Against Family,2023-06-01,67,74
@@ -1694,8 +1694,8 @@ Offenses Against Family,2024-09-01,67,55
 Offenses Against Family,2024-10-01,44,52
 Offenses Against Family,2024-11-01,56,56
 Offenses Against Family,2024-12-01,56,52
-Offenses Against Family,2025-01-01,73,62
-Offenses Against Family,2025-02-01,46,58
+Offenses Against Family,2025-01-01,74,62
+Offenses Against Family,2025-02-01,46,59
 Offenses Against Family,2025-03-01,64,61
 Offenses Against Family,2025-04-01,68,59
 Offenses Against Family,2025-05-01,70,67
@@ -1713,11 +1713,11 @@ Offenses Against Family,2026-04-01,72,66
 Offenses Against Family,2026-05-01,65,69
 Offenses Against Family,2026-06-01,42,60
 Offenses Against Family,2026-07-01,48,52
-Offenses Against Family,2026-08-01,52,47
+Offenses Against Family,2026-08-01,53,48
 Offenses Against Family,2026-09-01,58,53
-Offenses Against Family,2026-10-01,71,60
-Offenses Against Family,2026-11-01,42,57
-Offenses Against Family,2026-12-01,1,38
+Offenses Against Family,2026-10-01,71,61
+Offenses Against Family,2026-11-01,43,57
+Offenses Against Family,2026-12-01,2,39
 Prostitution,2019-01-01,74,NA
 Prostitution,2019-02-01,45,NA
 Prostitution,2019-03-01,55,58
@@ -1812,8 +1812,8 @@ Prostitution,2026-07-01,16,14
 Prostitution,2026-08-01,25,18
 Prostitution,2026-09-01,15,19
 Prostitution,2026-10-01,19,20
-Prostitution,2026-11-01,12,15
-Prostitution,2026-12-01,1,11
+Prostitution,2026-11-01,11,15
+Prostitution,2026-12-01,2,11
 Robbery,2019-01-01,658,NA
 Robbery,2019-02-01,497,NA
 Robbery,2019-03-01,509,555
@@ -1906,10 +1906,10 @@ Robbery,2026-05-01,399,355
 Robbery,2026-06-01,410,379
 Robbery,2026-07-01,452,420
 Robbery,2026-08-01,530,464
-Robbery,2026-09-01,421,468
-Robbery,2026-10-01,413,455
-Robbery,2026-11-01,387,407
-Robbery,2026-12-01,9,270
+Robbery,2026-09-01,423,468
+Robbery,2026-10-01,411,455
+Robbery,2026-11-01,384,406
+Robbery,2026-12-01,16,270
 Simple Assault,2019-01-01,1032,NA
 Simple Assault,2019-02-01,1062,NA
 Simple Assault,2019-03-01,1231,1108
@@ -1989,7 +1989,7 @@ Simple Assault,2025-04-01,1372,1219
 Simple Assault,2025-05-01,1385,1332
 Simple Assault,2025-06-01,1387,1381
 Simple Assault,2025-07-01,1407,1393
-Simple Assault,2025-08-01,1419,1404
+Simple Assault,2025-08-01,1420,1405
 Simple Assault,2025-09-01,1449,1425
 Simple Assault,2025-10-01,1400,1423
 Simple Assault,2025-11-01,1179,1343
@@ -2003,9 +2003,9 @@ Simple Assault,2026-06-01,1245,1319
 Simple Assault,2026-07-01,1338,1324
 Simple Assault,2026-08-01,1369,1317
 Simple Assault,2026-09-01,1454,1387
-Simple Assault,2026-10-01,1367,1397
-Simple Assault,2026-11-01,1117,1313
-Simple Assault,2026-12-01,35,840
+Simple Assault,2026-10-01,1366,1396
+Simple Assault,2026-11-01,1119,1313
+Simple Assault,2026-12-01,80,855
 Simple Battery,2019-01-01,3057,NA
 Simple Battery,2019-02-01,2868,NA
 Simple Battery,2019-03-01,3484,3136
@@ -2099,9 +2099,9 @@ Simple Battery,2026-06-01,3174,3149
 Simple Battery,2026-07-01,3181,3222
 Simple Battery,2026-08-01,3124,3160
 Simple Battery,2026-09-01,3107,3137
-Simple Battery,2026-10-01,3136,3122
-Simple Battery,2026-11-01,2779,3007
-Simple Battery,2026-12-01,88,2001
+Simple Battery,2026-10-01,3138,3123
+Simple Battery,2026-11-01,2779,3008
+Simple Battery,2026-12-01,166,2028
 Stolen Property,2019-01-01,8,NA
 Stolen Property,2019-02-01,2,NA
 Stolen Property,2019-03-01,5,5
@@ -2287,10 +2287,10 @@ Theft,2026-05-01,3340,3199
 Theft,2026-06-01,3253,3243
 Theft,2026-07-01,3402,3332
 Theft,2026-08-01,3435,3363
-Theft,2026-09-01,3339,3392
-Theft,2026-10-01,3344,3373
-Theft,2026-11-01,3042,3242
-Theft,2026-12-01,100,2162
+Theft,2026-09-01,3337,3391
+Theft,2026-10-01,3344,3372
+Theft,2026-11-01,3045,3242
+Theft,2026-12-01,210,2200
 Theft Over $500,2019-01-01,1110,NA
 Theft Over $500,2019-02-01,1082,NA
 Theft Over $500,2019-03-01,990,1061
@@ -2369,8 +2369,8 @@ Theft Over $500,2025-03-01,970,980
 Theft Over $500,2025-04-01,1097,1002
 Theft Over $500,2025-05-01,1248,1105
 Theft Over $500,2025-06-01,1267,1204
-Theft Over $500,2025-07-01,1577,1364
-Theft Over $500,2025-08-01,1369,1404
+Theft Over $500,2025-07-01,1578,1364
+Theft Over $500,2025-08-01,1369,1405
 Theft Over $500,2025-09-01,1214,1387
 Theft Over $500,2025-10-01,1254,1279
 Theft Over $500,2025-11-01,1067,1178
@@ -2384,9 +2384,9 @@ Theft Over $500,2026-06-01,1113,1139
 Theft Over $500,2026-07-01,1045,1154
 Theft Over $500,2026-08-01,1110,1089
 Theft Over $500,2026-09-01,995,1050
-Theft Over $500,2026-10-01,1004,1036
-Theft Over $500,2026-11-01,865,955
-Theft Over $500,2026-12-01,25,631
+Theft Over $500,2026-10-01,1005,1037
+Theft Over $500,2026-11-01,868,956
+Theft Over $500,2026-12-01,53,642
 Vandalism,2019-01-01,1727,NA
 Vandalism,2019-02-01,1628,NA
 Vandalism,2019-03-01,1939,1765
@@ -2481,8 +2481,8 @@ Vandalism,2026-07-01,2442,2248
 Vandalism,2026-08-01,2371,2298
 Vandalism,2026-09-01,2122,2312
 Vandalism,2026-10-01,2244,2246
-Vandalism,2026-11-01,1764,2043
-Vandalism,2026-12-01,52,1353
+Vandalism,2026-11-01,1768,2045
+Vandalism,2026-12-01,102,1371
 Weapons Violation,2019-01-01,459,NA
 Weapons Violation,2019-02-01,389,NA
 Weapons Violation,2019-03-01,510,453
@@ -2578,4 +2578,4 @@ Weapons Violation,2026-08-01,520,536
 Weapons Violation,2026-09-01,464,533
 Weapons Violation,2026-10-01,401,462
 Weapons Violation,2026-11-01,320,395
-Weapons Violation,2026-12-01,10,244
+Weapons Violation,2026-12-01,21,247
